@@ -46,7 +46,7 @@ Explicación detallada de cada pieza, de la sincronización y de los requisitos 
 ## Inicio rápido
 
 ```bash
-git clone https://github.com/USUARIO/ethereum-full-node.git
+git clone https://github.com/BraisCendan/ethereum_full_node.git
 cd ethereum-full-node
 
 make init           # crea .env a partir de .env.example
