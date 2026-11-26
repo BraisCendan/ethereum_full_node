@@ -1,0 +1,12 @@
+# Configuración local (puede contener contraseñas)
+.env
+
+# Secretos y datos por si alguien usa bind mounts en lugar de volúmenes
+jwt/
+*.hex
+data/
+
+# Sistema / editores
+.DS_Store
+.vscode/
+.idea/

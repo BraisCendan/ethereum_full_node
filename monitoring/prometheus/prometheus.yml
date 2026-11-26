@@ -1,0 +1,28 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: geth
+    metrics_path: /debug/metrics/prometheus
+    static_configs:
+      - targets: ["geth:6060"]
+        labels:
+          layer: execution
+
+  - job_name: lighthouse
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["lighthouse:5054"]
+        labels:
+          layer: consensus
+
+  - job_name: node
+    static_configs:
+      - targets: ["node-exporter:9100"]
+        labels:
+          layer: host
+
+  - job_name: prometheus
+    static_configs:
+      - targets: ["localhost:9090"]
